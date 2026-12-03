@@ -1,6 +1,20 @@
 {
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "articles": [
+    {
+      "date": "2026-12-01",
+      "source": "PubMed",
+      "title": "The roles of circular RNAs in interactions between RNA viruses and host cells.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126390/",
+      "summary": ""
+    },
+    {
+      "date": "2026-12-01",
+      "source": "PubMed",
+      "title": "Human Mobility and Recreational Activities Shape Exposure to Hantavirus: A Narrative Review of Global Epidemiology and Outbreaks.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43122072/",
+      "summary": ""
+    },
     {
       "date": "2026-12-01",
       "source": "PubMed",
@@ -545,6 +559,13 @@
       "source": "PubMed",
       "title": "Increasing spatial scale of analysis weakens and can mask the dilution effect for hantaviruses.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42709750/",
+      "summary": ""
+    },
+    {
+      "date": "2026-09-01",
+      "source": "PubMed",
+      "title": "Large language models for hantavirus-related infectious disease risk communication during the 2026 Andes virus outbreak: an expert-rated comparative content analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43120388/",
       "summary": ""
     },
     {
