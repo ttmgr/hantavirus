@@ -1,11 +1,18 @@
 {
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "articles": [
     {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "source": "PubMed",
       "title": "Dual-Target Inhibition of Puumala Virus Entry Glycoproteins Gn and Gc by Moringa oleifera-Derived Phytochemicals: An Integrated Computational Study.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43140723/",
+      "summary": ""
+    },
+    {
+      "date": "2026-12-01",
+      "source": "PubMed",
+      "title": "Targeting Hantaan virus envelope glycoprotein Gn with antiviral peptides: computational insights into viral attachment and fusion inhibition.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179382/",
       "summary": ""
     },
     {
