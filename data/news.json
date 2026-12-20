@@ -1,11 +1,25 @@
 {
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "articles": [
+    {
+      "date": "2026-12-20",
+      "source": "PubMed",
+      "title": "Age-stratified clinical prediction for hantavirus pulmonary syndrome in the Americas.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214733/",
+      "summary": ""
+    },
     {
       "date": "2026-12-15",
       "source": "PubMed",
       "title": "Dual-Target Inhibition of Puumala Virus Entry Glycoproteins Gn and Gc by Moringa oleifera-Derived Phytochemicals: An Integrated Computational Study.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43140723/",
+      "summary": ""
+    },
+    {
+      "date": "2026-12-01",
+      "source": "PubMed",
+      "title": "Hantavirus Knowledge and Pandemic Anxiety among Nurses in Türkiye: A Cross-Sectional Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216100/",
       "summary": ""
     },
     {
