@@ -1,6 +1,34 @@
 {
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "articles": [
+    {
+      "date": "2027-01-01",
+      "source": "PubMed",
+      "title": "Detection and Genomic Characterization of Playa de Oro Orthohantavirus in Rodents, Mexico.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217739/",
+      "summary": ""
+    },
+    {
+      "date": "2027-01-01",
+      "source": "PubMed",
+      "title": "Detection and Genomic Characterization of Novel Hantavirus in Dolphins, Australia.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217726/",
+      "summary": ""
+    },
+    {
+      "date": "2027-01-01",
+      "source": "PubMed",
+      "title": "Identification of Novel Mammalborne Orthohantavirus and Mammarenavirus by Deep Metatranscriptomics, Kansas, USA.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217713/",
+      "summary": ""
+    },
+    {
+      "date": "2026-12-21",
+      "source": "PubMed",
+      "title": "Hantavirus: epidemiology, pathogenesis, clinical features, transmission, and therapeutic strategies.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219551/",
+      "summary": ""
+    },
     {
       "date": "2026-12-20",
       "source": "PubMed",
@@ -643,6 +671,13 @@
       "source": "PubMed",
       "title": "Increasing spatial scale of analysis weakens and can mask the dilution effect for hantaviruses.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42709750/",
+      "summary": ""
+    },
+    {
+      "date": "2026-09-01",
+      "source": "PubMed",
+      "title": "Antibody-based therapies against Andes virus: from neutralization to Fc-mediated protection.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43218627/",
       "summary": ""
     },
     {
