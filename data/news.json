@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "articles": [
+    {
+      "date": "2027-01-01",
+      "source": "PubMed",
+      "title": "Marcela Ferres-solving the riddles of hantavirus.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233988/",
+      "summary": ""
+    },
     {
       "date": "2027-01-01",
       "source": "PubMed",
@@ -48,6 +55,34 @@
       "source": "PubMed",
       "title": "Dual-Target Inhibition of Puumala Virus Entry Glycoproteins Gn and Gc by Moringa oleifera-Derived Phytochemicals: An Integrated Computational Study.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43140723/",
+      "summary": ""
+    },
+    {
+      "date": "2026-12-01",
+      "source": "PubMed",
+      "title": "An Overview of Andes Hantavirus for Respiratory Clinicians.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237104/",
+      "summary": ""
+    },
+    {
+      "date": "2026-12-01",
+      "source": "PubMed",
+      "title": "Genome-wide patterns of differentiation and gene flow in the Oligoryzomys flavescens (Waterhouse, 1837) complex (Rodentia, Cricetidae): preliminary evidence from RAD-seq data.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43236831/",
+      "summary": ""
+    },
+    {
+      "date": "2026-12-01",
+      "source": "PubMed",
+      "title": "From zoonotic spillover to maritime amplification: rethinking hantavirus transmission in the era of expedition cruising.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43230760/",
+      "summary": ""
+    },
+    {
+      "date": "2026-12-01",
+      "source": "PubMed",
+      "title": "Lessons learned from recent hantavirus and norovirus outbreaks aboard cruise ships: implications for maritime outbreak preparedness.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43230613/",
       "summary": ""
     },
     {
